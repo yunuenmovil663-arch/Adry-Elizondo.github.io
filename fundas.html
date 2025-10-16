@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Adry Elizondo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Helvetica Neue', sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #ea84b0;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: #ff9cc7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 1rem 2rem;
+    }
+
+    header nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    header nav a:hover {
+      text-decoration: underline;
+      color: #ffe0ec;
+    }
+
+    .mandala-logo {
+      display: block;
+      margin: 30px auto 10px auto;
+      max-width: 150px;
+      height: auto;
+    }
+
+    .hero {
+      background: #ffffff;
+      color: #000;
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      opacity: 0.8;
+    }
+
+    .section {
+      background-color: #f9f5f2;
+      padding: 3rem 2rem;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+      color: #ea84b0;
+    }
+
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .product-card {
+      background-color: #fff;
+      width: 180px;
+      padding: 1rem;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 10px;
+      height: auto;
+    }
+
+    .product-card p {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #444;
+    }
+
+    .btn-volver {
+      display: block;
+      margin: 2rem auto 0;
+      background-color: #ff9cc7;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-volver:hover {
+      background-color: #ea84b0;
+    }
+
+    footer {
+      background-color: #ffffff;
+      color: #494040;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.8rem;
+      border-top: 1px solid #f0d6df;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index .html">Inicio</a>
+      <a href="fundas.html">Fundas Celular</a>
+      <a href="Contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <!--  LOGO -->
+  <img src="mandala.jpg" alt="Logo Mandala" class="mandala-logo" id="inicio">
+
+  <!-- SECCIÓN PRINCIPAL -->
+  <section class="hero">
+    <h1>Adry Elizondo</h1>
+    <p>PRODUCTOS HECHOS CON AMOR </p>
+  </section>
+
+  <!-- FUNDAS DE CELULAR -->
+  <section class="section" id="fundas">
+    <h2>Fundas para Celular</h2>
+    <div class="products">
+      <div class="product-card">
+        <img src="funda1.jpg" alt="Funda Noche Estrellada">
+        <p>Noche Estrellada - $450</p>
+      </div>
+      <div class="product-card">
+        <img src="funda2.jpeg" alt="Funda Cactus Coloridos">
+        <p>Cactus Coloridos - $420</p>
+      </div>
+      <div class="product-card">
+        <img src="funda3.jpg" alt="Funda Gravity Falls">
+        <p>Gravity Falls - $450</p>
+      </div>
+      <div class="product-card">
+        <img src="charms.jpeg" alt="Charms Case">
+        <p>Charms Case - $550</p>
+      </div>
+    </div>
+
+    <!-- Botón para volver -->
+    <a href="#inicio" class="btn-volver">⬅ Volver al inicio</a>
+  </section>
+
+  <!-- 🔸 CONTACTO -->
+  <section class="section" id="contacto">
+    <h2>Contacto</h2>
+    <div style="text-align:center; max-width:400px; margin:auto;">
+      <p>📍 Monterrey, Nuevo León, México</p>
+      <p>📞 Tel: +52 81 1234 5678</p>
+      <p>📧 Correo: <a href="mailto:adryelizondo@gmail.com" style="color:#ea84b0;">adryelizondo@gmail.com</a></p>
+      <p>📸 Instagram: <a href="https://www.instagram.com/adryelizondo.mx/" target="_blank" style="color:#ea84b0;">@adryelizondo</a></p>
+    </div>
+
+    <!-- Botón para volver -->
+    <a href="index .html" class="btn-volver">⬅ Volver al inicio</a>
+  </section>
+
+  <footer>
+    © 2025 adryelizondo.mx | Marca mexicana 💗
+  </footer>
+
+</body>
+</html>
